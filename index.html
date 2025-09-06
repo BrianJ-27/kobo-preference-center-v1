@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="rk-styles.css">
+ <title>Rakuten Kobo Preference Center</title>
+</head>
+
+<body>
+ <!---HEADER START HERE-->
+ <header class="header-container">
+  <a href=""><img src="images/Rakuten-Kobo-Logo-Red.png" height="33" width="177" alt="Rakuten Kobo Home"></a>
+ </header>
+ <!---HEADER END HERE-->
+ <!---MAIN CONTENT STARTS HERE-->
+ <main>
+  <section class="wrapper">
+   <!--VISUALLY HIDDEN MAIN HEADING TEXT-->
+   <h1 class="sr-only">Rakuten Preference Center</h1>
+   <p><a href="" class="copy-account">My Account</a> &gt;</p>
+   <!--FORM STARTS HERE-->
+   <form action="#" class="form-container">
+    <fieldset>
+     <legend class="main-legend">Your Email Inbox, Your Way</legend>
+     <p>Get only the emails you want from Kobo. Choose the updates you&#39;d like, and we&rsquo;ll leave the rest out of your Inbox.</p>
+     <!--SUCCESS MESSAGE SET TO HIDDEN ON PAGE LOAD-->
+     <p class="success-message" role="status" aria-live="polite">
+      <span><svg width="22" height="17" viewBox="0 0 22 17" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M21.5313 1.52944L7.06744 16.0415L0.490479 9.95026L1.50973 8.84974L7.02579 13.9585L20.4689 0.470551L21.5313 1.52944Z" fill="black" />
+       </svg></span>
+      <span>Your email preferences have been updated</span>
+      <button type="submit" class="btn_close-icon" aria-label="Close">
+       <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M7.00007 7.70701L12.3249 13.0319L13.0435 12.3364L7.70708 7L13.0435 1.66357L12.325 0.968106L7.00007 6.29299L1.6751 0.968018L0.956543 1.66349L6.29306 7L0.956567 12.3365L1.67512 13.032L7.00007 7.70701Z" fill="black" />
+       </svg>
+      </button>
+     </p>
+     <!--/SUCCESS MESSAGE SET TO HIDDEN ON PAGE LOAD-->
+     <!---PARENT / CHILD CHECKBOXES START HERE-->
+     <div class="preference-container">
+      <details class="details">
+       <summary class="top-level-preference-summary">
+        <span class="custom-checkbox">
+         <input id="book-egifts-offers" type="checkbox" name="book-egifts-offer" aria-labelledby="book-egifts-offers-label" />
+         <span id="book-egifts-offers-label" class="label-heading">Book and eGift Offers</span>
+        <span class="label-description" style="display: block;">
+          Find out about deals on eBooks and audiobooks, gift card promos, limited-time deals and sales events, and more.
+         </span>
+        </span>
+       </summary>
+       <div class="padL32">
+        <label for="book-deals" class="custom-checkbox">
+         <input type="checkbox" id="book-deals" name="book-deal">
+         <span class="sub-level-preference">
+          Book Deals and Exclusive Savings
+         </span>
+        </label>
+        <label for="discounts" class="custom-checkbox">
+         <input type="checkbox" id="discounts" name="discount">
+         <span class="sub-level-preference">
+          Discounts on Kobo eReaders and Accessories
+         </span>
+        </label>
+        <label for="gift-card-promos" class="custom-checkbox">
+         <input type="checkbox" id="gift-card-promos" name="gift-card-promo">
+         <span class="sub-level-preference">
+          Gift Card Promos
+         </span>
+        </label>
+       </div>
+      </details>
+     </div>
+     <div class="preference-container">
+      <details>
+       <summary class="top-level-preference-summary">
+        <span class="custom-checkbox">
+         <input id="stay-in-the-know" type="checkbox" name="sitk" aria-labelledby="stay-in-the-know-label" />
+         <span id="stay-in-the-know-label" class="label-heading">Stay in the Know</span>
+        <span class="label-description" style="display: block;">
+          Keep up with author interviews, literary awards and events, announcements about Kobo products, and more.
+         </span>
+        </span>
+       </summary>
+       <div class="padL32">
+        <label for="book-news-awards-events" class="custom-checkbox">
+         <input type="checkbox" id="book-news-awards-events" name="bnae">
+         <span class="sub-level-preference">
+          Book News, Awards, and Events
+         </span>
+        </label>
+        <label for="ereader-product-updates" class="custom-checkbox">
+         <input type="checkbox" id="ereader-product-updates" name="ereader-product-update">
+         <span class="sub-level-preference">
+          eReader and Product Updates
+         </span>
+        </label>
+       </div>
+      </details>
+     </div>
+     <div class="preference-container">
+      <details>
+       <summary class="top-level-preference-summary">
+        <span class="custom-checkbox">
+         <input id="optimize-readings" type="checkbox" name="optimize-reading" aria-labelledby="optimize-reading-label" />
+         <span id="optimize-reading-label" class="label-heading">Optimize Your Reading</span>
+        <span class="label-description" style="display: block;">
+          Get helpful reading progress updates and recaps, plus notifications for Wishlist items on sale or books left in your cart.
+         </span>
+        </span>
+       </summary>
+       <div class="padL32">
+        <label for="wishlists" class="custom-checkbox">
+         <input type="checkbox" id="wishlists" name="wishlist">
+         <span class="sub-level-preference">
+          Wishlist Sale Alert
+         </span>
+        </label>
+        <label for="shopping-carts" class="custom-checkbox">
+         <input type="checkbox" id="shopping-carts" name="shopping-cart">
+         <span class="sub-level-preference">
+          Shopping Cart Reminders
+         </span>
+        </label>
+        <label for="reading-progress" class="custom-checkbox">
+         <input type="checkbox" id="reading-progress" name="rp">
+         <span class="sub-level-preference">
+          Reading Progress
+         </span>
+        </label>
+        <label for="reading-goals-reminders" class="custom-checkbox">
+         <input type="checkbox" id="reading-goals-reminders" name="reading-goals-reminder">
+         <span class="sub-level-preference">
+          Reading Goals and Reminders
+         </span>
+        </label>
+        <label for="b-day-anniversary" class="custom-checkbox">
+         <input type="checkbox" id="b-day-anniversary" name="b-day-a-day">
+         <span class="sub-level-preference">
+          Birthday and Anniversary
+         </span>
+        </label>
+       </div>
+      </details>
+     </div>
+     <!---PARENT / CHILD CHECKBOXES END HERE-->
+     <!---STANDALONE CHECKBOXES START HERE-->
+     <div class="preference-container padL32">
+      <label for="new-releases" class="custom-checkbox">
+       <input type="checkbox" id="new-releases" name="new-releases">
+       <span class="label-heading">New Releases</span>
+       <span style="display: block;" class="label-description">Get weekly notifications about the latest books in the genres you like most.</span>
+      </label>
+     </div>
+     <div class="preference-container padL32">
+      <label for="personalized-recommendations" class="custom-checkbox">
+       <input type="checkbox" id="personalized-recommendations" name="personalized-recommendations">
+       <span class="label-heading">Personalized Recommendations</span>
+       <span style="display: block;" class="label-description">Get new suggestions based on your interests and what you&rsquo;ve been reading lately.</span>
+      </label>
+     </div>
+     <div class="preference-container padL32">
+      <label for="kobo-plus" class="custom-checkbox">
+       <input type="checkbox" id="kobo-plus" name="kobo-plus">
+       <span class="label-heading">Kobo Plus</span>
+       <span style="display: block;" class="label-description">Get updates on new books in the catalogue, plus exclusive offers and newsletters only for subscribers.</span>
+      </label>
+     </div>
+     <div class="preference-container padL32">
+      <label for="kobo-vip" class="custom-checkbox">
+       <input type="checkbox" id="kobo-vip" name="kobo-vip">
+       <span class="label-heading">Kobo VIP</span>
+       <span style="display: block;" class="label-description">Stay up to date on your VIP membership with special perks, early access offers, and more.</span>
+      </label>
+     </div>
+     <!---STANDALONE CHECKBOXES END HERE-->
+     <div id="submit-button" class="submit_btn-container">
+      <button type="button" class="btn submit_btn" disabled>Save Email Preferences</button>
+     </div>
+    </fieldset>
+    <!--UNSUBSCRIBE FROM ALL EMAILS-->
+    <fieldset>
+     <legend class="title-unsubscribe">Want to take a break from all emails?</legend>
+     <p class="copy-unsubscribe">Click Unsubscribe below to opt out. If you change your mind, you can always resubscribe to the emails you&rsquo;d like to get.
+     </p>
+     <p class="copy-unsubscribe">We will still send account-related service updates, and receipts for purchases or eGift cards.</p>
+     <div class="unsubscribe_btn-container">
+      <!-- BUTTON WILL ROUTE TO UNSUBSCRIBE PAGE BASED ON JS LOGIC-->
+      <button type="submit" class="btn unsubscribe_btn">Unsubscribe from all emails</button>
+     </div>
+    </fieldset>
+   </form>
+  </section>
+ </main>
+ <!---MAIN CONTENT ENDS HERE-->
+ <!---FOOTER STARTS HERE-->
+ <footer class="footer">
+  <p class="copy-footer txt-center">&copy; 2025 Rakuten Kobo Inc.</p>
+ </footer>
+ <!---FOOTER ENDS HERE-->
+ <script>
+  /**
+   * Updates the parent checkbox's state (checked, unchecked, or indeterminate)
+   * based on the checked status of its child checkboxes.
+   */
+  function updateParentState(parentCheckbox, childCheckboxes) {
+   const total = childCheckboxes.length;
+   const checkedCount = Array.from(childCheckboxes).filter(cb => cb.checked).length;
+   const wrapper = parentCheckbox.closest('.custom-checkbox');
+   if (!wrapper) return;
+
+   if (checkedCount === total) {
+    // All children checked → parent is fully checked
+    parentCheckbox.checked = true;
+    parentCheckbox.indeterminate = false;
+    wrapper.classList.remove('indeterminate');
+    wrapper.classList.add('checked');
+   } else if (checkedCount === 0) {
+    // None checked → parent is unchecked
+    parentCheckbox.checked = false;
+    parentCheckbox.indeterminate = false;
+    wrapper.classList.remove('indeterminate', 'checked');
+   } else {
+    // Some checked → parent is indeterminate
+    parentCheckbox.checked = false;
+    parentCheckbox.indeterminate = true;
+    wrapper.classList.add('indeterminate');
+    wrapper.classList.remove('checked');
+   }
+  }
+
+  /**
+   * Visually updates the checkbox's parent `.custom-checkbox` class
+   * based on whether it's checked or indeterminate.
+   */
+  function updateVisualState(checkboxInput) {
+   const wrapper = checkboxInput.closest('.custom-checkbox');
+   if (!wrapper) return;
+
+   if (checkboxInput.indeterminate) {
+    wrapper.classList.add('indeterminate');
+    wrapper.classList.remove('checked');
+   } else if (checkboxInput.checked) {
+    wrapper.classList.add('checked');
+    wrapper.classList.remove('indeterminate');
+   } else {
+    wrapper.classList.remove('checked', 'indeterminate');
+   }
+  }
+
+  /**
+   * Handler for when a parent checkbox is changed.
+   * It updates all child checkboxes to match the parent.
+   */
+  function onParentChange(event) {
+   const parentCb = event.target;
+   const detailsEl = parentCb.closest('details');
+   const childCbs = detailsEl.querySelectorAll('label.custom-checkbox input[type="checkbox"]');
+
+   childCbs.forEach(cb => {
+    cb.checked = parentCb.checked;
+    cb.indeterminate = false;
+    updateVisualState(cb);
+   });
+
+   parentCb.indeterminate = false;
+   updateVisualState(parentCb);
+   updateButtonState();
+  }
+
+  /**
+   * Handler for when a child checkbox is changed.
+   * It updates the parent checkbox based on the state of all children.
+   */
+  function onChildChange(event) {
+   const childCb = event.target;
+   const detailsEl = childCb.closest('details');
+   const parentCb = detailsEl.querySelector('summary .custom-checkbox input[type="checkbox"]');
+   const childCbs = detailsEl.querySelectorAll('label.custom-checkbox input[type="checkbox"]');
+
+   updateParentState(parentCb, childCbs);
+   updateVisualState(childCb);
+   updateButtonState();
+  }
+
+  /**
+   * Initializes the checkbox hierarchy (parent/child structure).
+   * All checkboxes start in a checked state, and event listeners are attached.
+   */
+  function initializeCheckboxHierarchy() {
+   const parentCheckboxes = document.querySelectorAll('.top-level-preference-summary .custom-checkbox input[type="checkbox"]');
+   const childCheckboxes = document.querySelectorAll('details label.custom-checkbox input[type="checkbox"]');
+
+   parentCheckboxes.forEach(parentCb => {
+    parentCb.checked = true;
+    parentCb.indeterminate = false;
+    parentCb.addEventListener('change', onParentChange);
+    updateVisualState(parentCb);
+   });
+
+   childCheckboxes.forEach(childCb => {
+    childCb.checked = true;
+    childCb.addEventListener('change', onChildChange);
+    updateVisualState(childCb);
+   });
+  }
+
+  /**
+   * Initializes any standalone checkboxes (not in parent/child structure).
+   * Sets their initial checked state and handles visual styling on toggle.
+   */
+  function initializeStandaloneCheckboxes() {
+   const standaloneCheckboxes = document.querySelectorAll('.preference-container.padL32 .custom-checkbox input[type="checkbox"]');
+
+   standaloneCheckboxes.forEach(cb => {
+    cb.checked = true;
+
+    cb.addEventListener('change', () => {
+     const wrapper = cb.closest('.custom-checkbox');
+     if (!wrapper) return;
+
+     wrapper.classList.toggle('checked', cb.checked);
+     updateButtonState();
+    });
+
+    const wrapper = cb.closest('.custom-checkbox');
+    if (wrapper) {
+     wrapper.classList.toggle('checked', cb.checked);
+    }
+   });
+  }
+
+  /**
+   * Checks all checkboxes and updates the submit button state.
+   * Submit is enabled if **any** checkbox is unchecked.
+   */
+  function updateButtonState() {
+   const allCheckboxes = document.querySelectorAll('input[type="checkbox"]');
+   const submitBtn = document.querySelector('.submit_btn');
+
+   if (!submitBtn) return;
+
+   const anyUnchecked = Array.from(allCheckboxes).some(cb => !cb.checked);
+
+   if (anyUnchecked) {
+    submitBtn.disabled = false;
+    submitBtn.classList.add('active');
+   } else {
+    submitBtn.disabled = true;
+    submitBtn.classList.remove('active');
+   }
+  }
+
+  /**
+   * Ensures submit button stays in sync with checkbox state
+   * by attaching listeners and checking state on load.
+   */
+  function initSubmitButtonStateWatcher() {
+   const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+   checkboxes.forEach(cb => cb.addEventListener('change', updateButtonState));
+   updateButtonState(); // initial check
+  }
+
+  // Initialize all behavior on DOM ready
+  document.addEventListener('DOMContentLoaded', () => {
+   initializeCheckboxHierarchy();
+   initializeStandaloneCheckboxes();
+   initSubmitButtonStateWatcher();
+  });
+
+  /* ------------------ Form Submission & Success Message ------------------ */
+
+  // Select core elements
+  const form = document.querySelector('form');
+  const submitBtn = document.querySelector('#submit-button');
+  const successMsg = document.querySelector('.success-message');
+  const closeBtn = document.querySelector('.btn_close-icon');
+
+  /**
+   * Handles form submission.
+   * Prevents default behavior and shows a success message instead.
+   */
+  submitBtn.addEventListener('click', function (e) {
+   e.preventDefault();
+
+   // Optional: Add save logic / API call here
+
+   // Show the success message visually
+   successMsg.classList.add('visible');
+
+   // Scroll the message into view for visibility/accessibility
+   successMsg.scrollIntoView({ behavior: 'smooth' });
+  });
+
+  /**
+   * Closes the success message when the close icon is clicked.
+   */
+  closeBtn.addEventListener('click', function (e) {
+   e.preventDefault();
+   successMsg.classList.remove('visible');
+  });
+ </script>
+</body>
+
+</html>

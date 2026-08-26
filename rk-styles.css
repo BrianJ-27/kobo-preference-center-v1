@@ -376,6 +376,16 @@ details[open] summary::before {
     background-image: url('data:image/svg+xml,%3Csvg%20width%3D%2214%22%20height%3D%229%22%20viewBox%3D%220%200%2014%209%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M12.47%208.53L6.99997%203.06L1.52997%208.53L0.469971%207.47L6.99997%200.940002L13.53%207.47L12.47%208.53Z%22%20fill%3D%22black%22%2F%3E%3C%2Fsvg%3E');
 }
 
+/* Standard approach for modern browsers */
+details summary {
+  list-style: none;
+}
+
+/* Fallback specifically for Safari and iOS Safari */
+details summary::-webkit-details-marker {
+  display: none;
+}
+
 /* SUCCESS MESSAGE STATE STYLES*/
 .success-message {
  display: none; 
